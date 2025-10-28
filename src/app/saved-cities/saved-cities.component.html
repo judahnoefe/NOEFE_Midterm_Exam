@@ -1,0 +1,6 @@
+<h2>Saved Cities</h2>
+<ul>
+  <li *ngFor="let w of weatherList">
+    <strong>{{ w.name }}</strong> - {{ w.main.temp }} °C, {{ w.weather[0].description }}
+  </li>
+</ul>
